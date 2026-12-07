@@ -1,6 +1,14 @@
 {
   "name": "bb-plugin-system-monitor-graphs",
   "version": "0.1.0",
+  "description": "Watches the machine bb runs on: CPU, memory, disk, network, and uptime in five cards with live sparkline history.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amarseillaise/bb-plugin-system-monitor-graphs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amarseillaise/bb-plugin-system-monitor-graphs/issues"
+  },
   "type": "module",
   "engines": {
     "bb": ">=0.49",
@@ -63,8 +71,10 @@
   ],
   "bbMarketplace": {
     "category": "utilities",
-    "secondaryCategories": [
-      "token-usage-and-limits"
+    "screenshots": [
+      "./screenshots/overview.png",
+      "./screenshots/cards.png"
     ]
-  }
+  },
+  "license": "MIT"
 }
