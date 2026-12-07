@@ -1,0 +1,70 @@
+{
+  "name": "bb-plugin-system-monitor-graphs",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "bb": ">=0.49",
+    "bbPluginSdk": ">=0.6.132"
+  },
+  "bb": {
+    "name": "System Monitor Graphs",
+    "description": "Watches the machine bb runs on: CPU, memory, disk, network, and uptime in five cards with live sparkline history.",
+    "branding": {
+      "icon": "./assets/icon.svg"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "build": "bb plugin build"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.132",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.0",
+    "typescript": "^5.7.0"
+  },
+  "files": [
+    "PLUGIN_OVERVIEW.md",
+    "README.md",
+    "app.tsx",
+    "assets",
+    "components",
+    "components.json",
+    "dist",
+    "lib",
+    "metrics.ts",
+    "package-lock.json",
+    "screenshots",
+    "server.ts",
+    "tests",
+    "tsconfig.json"
+  ],
+  "keywords": [
+    "bb-plugin",
+    "system-monitor",
+    "metrics",
+    "cpu",
+    "memory",
+    "disk",
+    "network",
+    "sparkline",
+    "dashboard",
+    "monitoring"
+  ],
+  "bbMarketplace": {
+    "category": "utilities",
+    "secondaryCategories": [
+      "token-usage-and-limits"
+    ]
+  }
+}
