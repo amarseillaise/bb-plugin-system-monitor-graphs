@@ -60,7 +60,7 @@ bb plugin install path:/abs/path/to/bb-plugin-system-monitor-graphs --yes
 
 # 2. Git repository: bb clones it, npm-installs prod deps with its own npm, builds
 git tag v0.1.0 && git push <remote> main v0.1.0
-bb plugin install git:https://github.com/<you>/bb-plugin-system-monitor-graphs.git@v0.1.0
+bb plugin install git:https://github.com/amarseillaise/bb-plugin-system-monitor-graphs.git@v0.1.0
 
 # 3. npm publish, then
 bb plugin install npm:bb-plugin-system-monitor-graphs@^0.1.0
